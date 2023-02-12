@@ -2,7 +2,9 @@
 Leave a comment and let us know if you have a better way
 ```
 
-## Step1: Find hardcoded list of texture filename in RedStone.exe using binary editor
+## Step1: Find hardcoded list
+
+First of all, we need to get a hardcoded list of texture filename in RedStone.exe using binary editor
 
 ![image](https://user-images.githubusercontent.com/63048878/218297489-38d4b971-63ed-433b-a70e-21a74dac07b5.png)
 
