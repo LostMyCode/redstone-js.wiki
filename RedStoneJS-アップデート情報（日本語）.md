@@ -26,3 +26,11 @@
 
 関連プルリクエスト:
 * https://github.com/LostMyCode/redstone-js/pull/7
+
+## 2023.11.26
+* ミニマップ追加
+* 衝突判定実装（設定から切り替え可）
+
+関連プルリクエスト:
+* https://github.com/LostMyCode/redstone-js/pull/8
+* https://github.com/LostMyCode/redstone-js/pull/9
