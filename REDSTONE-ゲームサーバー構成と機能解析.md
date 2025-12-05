@@ -5,6 +5,8 @@ REDSTONE ONLINE は、複数の専門サーバーが連携して動作する大�
 
 ## サーバー構成の概要
 
+<img width="1018" height="682" alt="image" src="https://github.com/user-attachments/assets/c8d1de9b-34e8-4f7f-ab1a-0a4ee77c989c" />
+
 REDSTONE ゲームサーバーは、以下の主要なサーバーで構成されています。
 
 1.  **RedStone_LoginServer**: ログイン認証とアカウント管理を担当。
